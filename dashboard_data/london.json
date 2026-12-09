@@ -1,0 +1,10 @@
+{
+  "records": 19723,
+  "locations": 15061,
+  "grid_cell_m": 500,
+  "grid_points": 6297,
+  "median_m_to_any": 390,
+  "median_m_to_rapid": 1115,
+  "area_share_over_1km_from_any": 0.188,
+  "area_share_over_1km_from_rapid": 0.565
+}

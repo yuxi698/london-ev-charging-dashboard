@@ -1,0 +1,3 @@
+# Always use the light theme, even when the computer or browser is in dark mode
+[theme]
+base = "light"
